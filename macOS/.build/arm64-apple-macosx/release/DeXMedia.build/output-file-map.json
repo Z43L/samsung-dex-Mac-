@@ -1,0 +1,31 @@
+{
+  "": {
+    "dependencies": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/DeXMedia.build/DeXMedia.d",
+    "object": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/DeXMedia.build/DeXMedia.o",
+    "swift-dependencies": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/DeXMedia.build/primary.swiftdeps"
+  },
+  "/Users/david/Desktop/sansung dex /macOS/Sources/DeXMedia/AnnexBParser.swift": {
+    "object": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/DeXMedia.build/AnnexBParser.swift.o",
+    "swiftmodule": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/DeXMedia.build/AnnexBParser~partial.swiftmodule",
+    "swift-dependencies": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/DeXMedia.build/AnnexBParser.swiftdeps",
+    "diagnostics": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/DeXMedia.build/AnnexBParser.dia"
+  },
+  "/Users/david/Desktop/sansung dex /macOS/Sources/DeXMedia/AudioPlayer.swift": {
+    "object": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/DeXMedia.build/AudioPlayer.swift.o",
+    "swiftmodule": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/DeXMedia.build/AudioPlayer~partial.swiftmodule",
+    "swift-dependencies": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/DeXMedia.build/AudioPlayer.swiftdeps",
+    "diagnostics": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/DeXMedia.build/AudioPlayer.dia"
+  },
+  "/Users/david/Desktop/sansung dex /macOS/Sources/DeXMedia/MetalVideoRenderer.swift": {
+    "object": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/DeXMedia.build/MetalVideoRenderer.swift.o",
+    "swiftmodule": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/DeXMedia.build/MetalVideoRenderer~partial.swiftmodule",
+    "swift-dependencies": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/DeXMedia.build/MetalVideoRenderer.swiftdeps",
+    "diagnostics": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/DeXMedia.build/MetalVideoRenderer.dia"
+  },
+  "/Users/david/Desktop/sansung dex /macOS/Sources/DeXMedia/VideoDecoder.swift": {
+    "object": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/DeXMedia.build/VideoDecoder.swift.o",
+    "swiftmodule": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/DeXMedia.build/VideoDecoder~partial.swiftmodule",
+    "swift-dependencies": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/DeXMedia.build/VideoDecoder.swiftdeps",
+    "diagnostics": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/DeXMedia.build/VideoDecoder.dia"
+  }
+}

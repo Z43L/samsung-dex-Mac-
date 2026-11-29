@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreDiscovery.build/primary.swiftdeps"
+  },
+  "/Users/david/Desktop/sansung dex /macOS/Sources/CoreDiscovery/WirelessDiscovery.swift": {
+    "dependencies": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreDiscovery.build/WirelessDiscovery.d",
+    "object": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreDiscovery.build/WirelessDiscovery.swift.o",
+    "swiftmodule": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreDiscovery.build/WirelessDiscovery~partial.swiftmodule",
+    "swift-dependencies": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreDiscovery.build/WirelessDiscovery.swiftdeps",
+    "diagnostics": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreDiscovery.build/WirelessDiscovery.dia"
+  }
+}

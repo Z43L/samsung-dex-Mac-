@@ -1,0 +1,1480 @@
+{
+  "builtTestProducts" : [
+
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.CoreADB-arm64-apple-macosx-debug.module" : {
+      "executable" : "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "fileList" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreADB.build/sources",
+      "importPath" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/Sources/CoreADB/ADBManager.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/Modules/CoreDiscovery.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreADB.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "CoreADB",
+      "moduleOutputPath" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/Modules/CoreADB.swiftmodule",
+      "objects" : [
+        "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreADB.build/ADBManager.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx15.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreADB.build/include/CoreADB-Swift.h",
+        "-swift-version",
+        "6",
+        "-I",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-L",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-plugin-path",
+        "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "macos"
+      ],
+      "outputFileMapPath" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreADB.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreADB.build/ADBManager.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/Modules/CoreADB.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/david/Desktop/sansung dex /macOS/Sources/CoreADB/ADBManager.swift"
+      ],
+      "tempsPath" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreADB.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.CoreDiscovery-arm64-apple-macosx-debug.module" : {
+      "executable" : "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "fileList" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreDiscovery.build/sources",
+      "importPath" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/Sources/CoreDiscovery/WirelessDiscovery.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreDiscovery.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "CoreDiscovery",
+      "moduleOutputPath" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/Modules/CoreDiscovery.swiftmodule",
+      "objects" : [
+        "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreDiscovery.build/WirelessDiscovery.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx15.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreDiscovery.build/include/CoreDiscovery-Swift.h",
+        "-swift-version",
+        "6",
+        "-I",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-L",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-plugin-path",
+        "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "macos"
+      ],
+      "outputFileMapPath" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreDiscovery.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreDiscovery.build/WirelessDiscovery.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/Modules/CoreDiscovery.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/david/Desktop/sansung dex /macOS/Sources/CoreDiscovery/WirelessDiscovery.swift"
+      ],
+      "tempsPath" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreDiscovery.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.CoreInput-arm64-apple-macosx-debug.module" : {
+      "executable" : "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "fileList" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreInput.build/sources",
+      "importPath" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/Sources/CoreInput/KeyCodeMapper.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/Modules/CoreProtocol.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreInput.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "CoreInput",
+      "moduleOutputPath" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/Modules/CoreInput.swiftmodule",
+      "objects" : [
+        "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreInput.build/KeyCodeMapper.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx15.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreInput.build/include/CoreInput-Swift.h",
+        "-swift-version",
+        "6",
+        "-I",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-L",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-plugin-path",
+        "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "macos"
+      ],
+      "outputFileMapPath" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreInput.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreInput.build/KeyCodeMapper.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/Modules/CoreInput.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/david/Desktop/sansung dex /macOS/Sources/CoreInput/KeyCodeMapper.swift"
+      ],
+      "tempsPath" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreInput.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.CoreProtocol-arm64-apple-macosx-debug.module" : {
+      "executable" : "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "fileList" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreProtocol.build/sources",
+      "importPath" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/Sources/CoreProtocol/DisplayProfile.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/Sources/CoreProtocol/Messages.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/Sources/CoreProtocol/Packet.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/Sources/CoreProtocol/StreamClient.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreProtocol.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "CoreProtocol",
+      "moduleOutputPath" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/Modules/CoreProtocol.swiftmodule",
+      "objects" : [
+        "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreProtocol.build/DisplayProfile.swift.o",
+        "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreProtocol.build/Messages.swift.o",
+        "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreProtocol.build/Packet.swift.o",
+        "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreProtocol.build/StreamClient.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx15.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreProtocol.build/include/CoreProtocol-Swift.h",
+        "-swift-version",
+        "6",
+        "-I",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-L",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-plugin-path",
+        "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "macos"
+      ],
+      "outputFileMapPath" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreProtocol.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreProtocol.build/DisplayProfile.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreProtocol.build/Messages.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreProtocol.build/Packet.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreProtocol.build/StreamClient.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/Modules/CoreProtocol.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/david/Desktop/sansung dex /macOS/Sources/CoreProtocol/DisplayProfile.swift",
+        "/Users/david/Desktop/sansung dex /macOS/Sources/CoreProtocol/Messages.swift",
+        "/Users/david/Desktop/sansung dex /macOS/Sources/CoreProtocol/Packet.swift",
+        "/Users/david/Desktop/sansung dex /macOS/Sources/CoreProtocol/StreamClient.swift"
+      ],
+      "tempsPath" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreProtocol.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.DeXMedia-arm64-apple-macosx-debug.module" : {
+      "executable" : "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "fileList" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMedia.build/sources",
+      "importPath" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/Sources/DeXMedia/AnnexBParser.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/Sources/DeXMedia/AudioPlayer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/Sources/DeXMedia/MetalVideoRenderer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/Sources/DeXMedia/VideoDecoder.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/Modules/CoreProtocol.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMedia.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "DeXMedia",
+      "moduleOutputPath" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/Modules/DeXMedia.swiftmodule",
+      "objects" : [
+        "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMedia.build/AnnexBParser.swift.o",
+        "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMedia.build/AudioPlayer.swift.o",
+        "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMedia.build/MetalVideoRenderer.swift.o",
+        "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMedia.build/VideoDecoder.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx15.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMedia.build/include/DeXMedia-Swift.h",
+        "-swift-version",
+        "6",
+        "-I",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-L",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-plugin-path",
+        "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "macos"
+      ],
+      "outputFileMapPath" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMedia.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMedia.build/AnnexBParser.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMedia.build/AudioPlayer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMedia.build/MetalVideoRenderer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMedia.build/VideoDecoder.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/Modules/DeXMedia.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/david/Desktop/sansung dex /macOS/Sources/DeXMedia/AnnexBParser.swift",
+        "/Users/david/Desktop/sansung dex /macOS/Sources/DeXMedia/AudioPlayer.swift",
+        "/Users/david/Desktop/sansung dex /macOS/Sources/DeXMedia/MetalVideoRenderer.swift",
+        "/Users/david/Desktop/sansung dex /macOS/Sources/DeXMedia/VideoDecoder.swift"
+      ],
+      "tempsPath" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMedia.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.DeXMonitorApp-arm64-apple-macosx-debug.module" : {
+      "executable" : "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "fileList" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMonitorApp.build/sources",
+      "importPath" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/Sources/DeXMonitorApp/ContentView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/Sources/DeXMonitorApp/DeXMetalViewport.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/Sources/DeXMonitorApp/DeXMonitorApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/Sources/DeXMonitorApp/SessionController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/Modules/CoreProtocol.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/Modules/CoreDiscovery.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/Modules/CoreADB.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/Modules/DeXMedia.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/Modules/CoreInput.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMonitorApp.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "DeXMonitorApp",
+      "moduleOutputPath" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/Modules/DeXMonitorApp.swiftmodule",
+      "objects" : [
+        "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMonitorApp.build/ContentView.swift.o",
+        "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMonitorApp.build/DeXMetalViewport.swift.o",
+        "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMonitorApp.build/DeXMonitorApp.swift.o",
+        "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMonitorApp.build/SessionController.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx15.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "DeXMonitorApp_main",
+        "-swift-version",
+        "6",
+        "-I",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-L",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-plugin-path",
+        "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "macos"
+      ],
+      "outputFileMapPath" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMonitorApp.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMonitorApp.build/ContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMonitorApp.build/DeXMetalViewport.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMonitorApp.build/DeXMonitorApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMonitorApp.build/SessionController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/Modules/DeXMonitorApp.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/david/Desktop/sansung dex /macOS/Sources/DeXMonitorApp/ContentView.swift",
+        "/Users/david/Desktop/sansung dex /macOS/Sources/DeXMonitorApp/DeXMetalViewport.swift",
+        "/Users/david/Desktop/sansung dex /macOS/Sources/DeXMonitorApp/DeXMonitorApp.swift",
+        "/Users/david/Desktop/sansung dex /macOS/Sources/DeXMonitorApp/SessionController.swift"
+      ],
+      "tempsPath" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMonitorApp.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.DeXMonitorSelfTest-arm64-apple-macosx-debug.module" : {
+      "executable" : "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "fileList" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMonitorSelfTest.build/sources",
+      "importPath" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/Sources/DeXMonitorSelfTest/main.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/Modules/CoreProtocol.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/Modules/CoreInput.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/Modules/DeXMedia.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMonitorSelfTest.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "DeXMonitorSelfTest",
+      "moduleOutputPath" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/Modules/DeXMonitorSelfTest.swiftmodule",
+      "objects" : [
+        "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMonitorSelfTest.build/main.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx15.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "DeXMonitorSelfTest_main",
+        "-swift-version",
+        "6",
+        "-I",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-L",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-plugin-path",
+        "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "macos"
+      ],
+      "outputFileMapPath" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMonitorSelfTest.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMonitorSelfTest.build/main.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/Modules/DeXMonitorSelfTest.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/david/Desktop/sansung dex /macOS/Sources/DeXMonitorSelfTest/main.swift"
+      ],
+      "tempsPath" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMonitorSelfTest.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "CoreADB" : [
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "-module-name",
+      "CoreADB",
+      "-package-name",
+      "macos",
+      "-c",
+      "/Users/david/Desktop/sansung dex /macOS/Sources/CoreADB/ADBManager.swift",
+      "-I",
+      "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx15.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreADB.build/include/CoreADB-Swift.h",
+      "-swift-version",
+      "6",
+      "-I",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-L",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-plugin-path",
+      "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "macos",
+      "-driver-use-frontend-path",
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+    ],
+    "CoreDiscovery" : [
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "-module-name",
+      "CoreDiscovery",
+      "-package-name",
+      "macos",
+      "-c",
+      "/Users/david/Desktop/sansung dex /macOS/Sources/CoreDiscovery/WirelessDiscovery.swift",
+      "-I",
+      "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx15.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreDiscovery.build/include/CoreDiscovery-Swift.h",
+      "-swift-version",
+      "6",
+      "-I",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-L",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-plugin-path",
+      "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "macos",
+      "-driver-use-frontend-path",
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+    ],
+    "CoreInput" : [
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "-module-name",
+      "CoreInput",
+      "-package-name",
+      "macos",
+      "-c",
+      "/Users/david/Desktop/sansung dex /macOS/Sources/CoreInput/KeyCodeMapper.swift",
+      "-I",
+      "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx15.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreInput.build/include/CoreInput-Swift.h",
+      "-swift-version",
+      "6",
+      "-I",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-L",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-plugin-path",
+      "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "macos",
+      "-driver-use-frontend-path",
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+    ],
+    "CoreProtocol" : [
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "-module-name",
+      "CoreProtocol",
+      "-package-name",
+      "macos",
+      "-c",
+      "/Users/david/Desktop/sansung dex /macOS/Sources/CoreProtocol/DisplayProfile.swift",
+      "/Users/david/Desktop/sansung dex /macOS/Sources/CoreProtocol/Messages.swift",
+      "/Users/david/Desktop/sansung dex /macOS/Sources/CoreProtocol/Packet.swift",
+      "/Users/david/Desktop/sansung dex /macOS/Sources/CoreProtocol/StreamClient.swift",
+      "-I",
+      "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx15.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreProtocol.build/include/CoreProtocol-Swift.h",
+      "-swift-version",
+      "6",
+      "-I",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-L",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-plugin-path",
+      "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "macos",
+      "-driver-use-frontend-path",
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+    ],
+    "DeXMedia" : [
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "-module-name",
+      "DeXMedia",
+      "-package-name",
+      "macos",
+      "-c",
+      "/Users/david/Desktop/sansung dex /macOS/Sources/DeXMedia/AnnexBParser.swift",
+      "/Users/david/Desktop/sansung dex /macOS/Sources/DeXMedia/AudioPlayer.swift",
+      "/Users/david/Desktop/sansung dex /macOS/Sources/DeXMedia/MetalVideoRenderer.swift",
+      "/Users/david/Desktop/sansung dex /macOS/Sources/DeXMedia/VideoDecoder.swift",
+      "-I",
+      "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx15.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMedia.build/include/DeXMedia-Swift.h",
+      "-swift-version",
+      "6",
+      "-I",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-L",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-plugin-path",
+      "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "macos",
+      "-driver-use-frontend-path",
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+    ],
+    "DeXMonitorApp" : [
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "-module-name",
+      "DeXMonitorApp",
+      "-package-name",
+      "macos",
+      "-c",
+      "/Users/david/Desktop/sansung dex /macOS/Sources/DeXMonitorApp/ContentView.swift",
+      "/Users/david/Desktop/sansung dex /macOS/Sources/DeXMonitorApp/DeXMetalViewport.swift",
+      "/Users/david/Desktop/sansung dex /macOS/Sources/DeXMonitorApp/DeXMonitorApp.swift",
+      "/Users/david/Desktop/sansung dex /macOS/Sources/DeXMonitorApp/SessionController.swift",
+      "-I",
+      "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx15.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "DeXMonitorApp_main",
+      "-swift-version",
+      "6",
+      "-I",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-L",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-plugin-path",
+      "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "macos",
+      "-driver-use-frontend-path",
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+    ],
+    "DeXMonitorSelfTest" : [
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "-module-name",
+      "DeXMonitorSelfTest",
+      "-package-name",
+      "macos",
+      "-c",
+      "/Users/david/Desktop/sansung dex /macOS/Sources/DeXMonitorSelfTest/main.swift",
+      "-I",
+      "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx15.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "DeXMonitorSelfTest_main",
+      "-swift-version",
+      "6",
+      "-I",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-L",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-plugin-path",
+      "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "macos",
+      "-driver-use-frontend-path",
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "CoreADB" : [
+      "CoreDiscovery"
+    ],
+    "CoreDiscovery" : [
+
+    ],
+    "CoreInput" : [
+      "CoreProtocol"
+    ],
+    "CoreProtocol" : [
+
+    ],
+    "DeXMedia" : [
+      "CoreProtocol"
+    ],
+    "DeXMonitorApp" : [
+      "CoreInput",
+      "DeXMedia",
+      "CoreADB",
+      "CoreDiscovery",
+      "CoreProtocol"
+    ],
+    "DeXMonitorSelfTest" : [
+      "DeXMedia",
+      "CoreInput",
+      "CoreProtocol"
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreADB.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/Sources/CoreADB/ADBManager.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreADB.build/sources"
+    },
+    "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreDiscovery.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/Sources/CoreDiscovery/WirelessDiscovery.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreDiscovery.build/sources"
+    },
+    "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreInput.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/Sources/CoreInput/KeyCodeMapper.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreInput.build/sources"
+    },
+    "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreProtocol.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/Sources/CoreProtocol/DisplayProfile.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/Sources/CoreProtocol/Messages.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/Sources/CoreProtocol/Packet.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/Sources/CoreProtocol/StreamClient.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreProtocol.build/sources"
+    },
+    "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMedia.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/Sources/DeXMedia/AnnexBParser.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/Sources/DeXMedia/AudioPlayer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/Sources/DeXMedia/MetalVideoRenderer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/Sources/DeXMedia/VideoDecoder.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMedia.build/sources"
+    },
+    "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMonitor-entitlement.plist" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<entitlement-plist>"
+        },
+        {
+          "kind" : "virtual",
+          "name" : "<com.apple.security.get-task-allow>"
+        }
+      ],
+      "outputFilePath" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMonitor-entitlement.plist"
+    },
+    "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMonitor.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreADB.build/ADBManager.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreDiscovery.build/WirelessDiscovery.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreInput.build/KeyCodeMapper.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreProtocol.build/DisplayProfile.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreProtocol.build/Messages.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreProtocol.build/Packet.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreProtocol.build/StreamClient.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMedia.build/AnnexBParser.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMedia.build/AudioPlayer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMedia.build/MetalVideoRenderer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMedia.build/VideoDecoder.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMonitorApp.build/ContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMonitorApp.build/DeXMetalViewport.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMonitorApp.build/DeXMonitorApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMonitorApp.build/SessionController.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMonitor.product/Objects.LinkFileList"
+    },
+    "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMonitorApp.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/Sources/DeXMonitorApp/ContentView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/Sources/DeXMonitorApp/DeXMetalViewport.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/Sources/DeXMonitorApp/DeXMonitorApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/Sources/DeXMonitorApp/SessionController.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMonitorApp.build/sources"
+    },
+    "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMonitorSelfTest-entitlement.plist" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<entitlement-plist>"
+        },
+        {
+          "kind" : "virtual",
+          "name" : "<com.apple.security.get-task-allow>"
+        }
+      ],
+      "outputFilePath" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMonitorSelfTest-entitlement.plist"
+    },
+    "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMonitorSelfTest.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/Sources/DeXMonitorSelfTest/main.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMonitorSelfTest.build/sources"
+    },
+    "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMonitorSelfTest.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreInput.build/KeyCodeMapper.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreProtocol.build/DisplayProfile.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreProtocol.build/Messages.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreProtocol.build/Packet.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreProtocol.build/StreamClient.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMedia.build/AnnexBParser.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMedia.build/AudioPlayer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMedia.build/MetalVideoRenderer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMedia.build/VideoDecoder.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMonitorSelfTest.build/main.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/DeXMonitorSelfTest.product/Objects.LinkFileList"
+    },
+    "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+    }
+  }
+}

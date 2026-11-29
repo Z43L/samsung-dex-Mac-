@@ -1,0 +1,13 @@
+{
+  "": {
+    "dependencies": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/DeXMonitorSelfTest.build/DeXMonitorSelfTest.d",
+    "object": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/DeXMonitorSelfTest.build/DeXMonitorSelfTest.o",
+    "swift-dependencies": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/DeXMonitorSelfTest.build/primary.swiftdeps"
+  },
+  "/Users/david/Desktop/sansung dex /macOS/Sources/DeXMonitorSelfTest/main.swift": {
+    "object": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/DeXMonitorSelfTest.build/main.swift.o",
+    "swiftmodule": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/DeXMonitorSelfTest.build/main~partial.swiftmodule",
+    "swift-dependencies": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/DeXMonitorSelfTest.build/main.swiftdeps",
+    "diagnostics": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/DeXMonitorSelfTest.build/main.dia"
+  }
+}

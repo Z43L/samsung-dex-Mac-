@@ -1,0 +1,31 @@
+{
+  "": {
+    "dependencies": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/CoreProtocol.build/CoreProtocol.d",
+    "object": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/CoreProtocol.build/CoreProtocol.o",
+    "swift-dependencies": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/CoreProtocol.build/primary.swiftdeps"
+  },
+  "/Users/david/Desktop/sansung dex /macOS/Sources/CoreProtocol/DisplayProfile.swift": {
+    "object": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/CoreProtocol.build/DisplayProfile.swift.o",
+    "swiftmodule": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/CoreProtocol.build/DisplayProfile~partial.swiftmodule",
+    "swift-dependencies": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/CoreProtocol.build/DisplayProfile.swiftdeps",
+    "diagnostics": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/CoreProtocol.build/DisplayProfile.dia"
+  },
+  "/Users/david/Desktop/sansung dex /macOS/Sources/CoreProtocol/Messages.swift": {
+    "object": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/CoreProtocol.build/Messages.swift.o",
+    "swiftmodule": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/CoreProtocol.build/Messages~partial.swiftmodule",
+    "swift-dependencies": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/CoreProtocol.build/Messages.swiftdeps",
+    "diagnostics": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/CoreProtocol.build/Messages.dia"
+  },
+  "/Users/david/Desktop/sansung dex /macOS/Sources/CoreProtocol/Packet.swift": {
+    "object": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/CoreProtocol.build/Packet.swift.o",
+    "swiftmodule": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/CoreProtocol.build/Packet~partial.swiftmodule",
+    "swift-dependencies": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/CoreProtocol.build/Packet.swiftdeps",
+    "diagnostics": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/CoreProtocol.build/Packet.dia"
+  },
+  "/Users/david/Desktop/sansung dex /macOS/Sources/CoreProtocol/StreamClient.swift": {
+    "object": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/CoreProtocol.build/StreamClient.swift.o",
+    "swiftmodule": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/CoreProtocol.build/StreamClient~partial.swiftmodule",
+    "swift-dependencies": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/CoreProtocol.build/StreamClient.swiftdeps",
+    "diagnostics": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/CoreProtocol.build/StreamClient.dia"
+  }
+}

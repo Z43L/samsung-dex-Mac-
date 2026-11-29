@@ -1,0 +1,3 @@
+module CoreADB {
+    header "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreADB.build/include/CoreADB-Swift.h"
+}

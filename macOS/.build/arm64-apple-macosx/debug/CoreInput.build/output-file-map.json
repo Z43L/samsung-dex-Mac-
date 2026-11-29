@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreInput.build/primary.swiftdeps"
+  },
+  "/Users/david/Desktop/sansung dex /macOS/Sources/CoreInput/KeyCodeMapper.swift": {
+    "dependencies": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreInput.build/KeyCodeMapper.d",
+    "object": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreInput.build/KeyCodeMapper.swift.o",
+    "swiftmodule": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreInput.build/KeyCodeMapper~partial.swiftmodule",
+    "swift-dependencies": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreInput.build/KeyCodeMapper.swiftdeps",
+    "diagnostics": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreInput.build/KeyCodeMapper.dia"
+  }
+}

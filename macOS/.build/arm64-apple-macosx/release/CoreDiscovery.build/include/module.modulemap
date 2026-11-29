@@ -1,0 +1,3 @@
+module CoreDiscovery {
+    header "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/CoreDiscovery.build/include/CoreDiscovery-Swift.h"
+}

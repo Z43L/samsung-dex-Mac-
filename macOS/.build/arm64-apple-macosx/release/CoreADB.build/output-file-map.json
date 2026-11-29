@@ -1,0 +1,13 @@
+{
+  "": {
+    "dependencies": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/CoreADB.build/CoreADB.d",
+    "object": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/CoreADB.build/CoreADB.o",
+    "swift-dependencies": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/CoreADB.build/primary.swiftdeps"
+  },
+  "/Users/david/Desktop/sansung dex /macOS/Sources/CoreADB/ADBManager.swift": {
+    "object": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/CoreADB.build/ADBManager.swift.o",
+    "swiftmodule": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/CoreADB.build/ADBManager~partial.swiftmodule",
+    "swift-dependencies": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/CoreADB.build/ADBManager.swiftdeps",
+    "diagnostics": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/CoreADB.build/ADBManager.dia"
+  }
+}

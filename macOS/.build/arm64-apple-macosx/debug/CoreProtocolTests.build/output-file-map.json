@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreProtocolTests.build/primary.swiftdeps"
+  },
+  "/Users/david/Desktop/sansung dex /macOS/Tests/CoreProtocolTests/CoreProtocolTests.swift": {
+    "dependencies": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreProtocolTests.build/CoreProtocolTests.d",
+    "object": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreProtocolTests.build/CoreProtocolTests.swift.o",
+    "swiftmodule": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreProtocolTests.build/CoreProtocolTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreProtocolTests.build/CoreProtocolTests.swiftdeps",
+    "diagnostics": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/debug/CoreProtocolTests.build/CoreProtocolTests.dia"
+  }
+}

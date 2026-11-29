@@ -1,0 +1,31 @@
+{
+  "": {
+    "dependencies": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/DeXMonitorApp.build/DeXMonitorApp.d",
+    "object": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/DeXMonitorApp.build/DeXMonitorApp.o",
+    "swift-dependencies": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/DeXMonitorApp.build/primary.swiftdeps"
+  },
+  "/Users/david/Desktop/sansung dex /macOS/Sources/DeXMonitorApp/ContentView.swift": {
+    "object": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/DeXMonitorApp.build/ContentView.swift.o",
+    "swiftmodule": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/DeXMonitorApp.build/ContentView~partial.swiftmodule",
+    "swift-dependencies": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/DeXMonitorApp.build/ContentView.swiftdeps",
+    "diagnostics": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/DeXMonitorApp.build/ContentView.dia"
+  },
+  "/Users/david/Desktop/sansung dex /macOS/Sources/DeXMonitorApp/DeXMetalViewport.swift": {
+    "object": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/DeXMonitorApp.build/DeXMetalViewport.swift.o",
+    "swiftmodule": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/DeXMonitorApp.build/DeXMetalViewport~partial.swiftmodule",
+    "swift-dependencies": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/DeXMonitorApp.build/DeXMetalViewport.swiftdeps",
+    "diagnostics": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/DeXMonitorApp.build/DeXMetalViewport.dia"
+  },
+  "/Users/david/Desktop/sansung dex /macOS/Sources/DeXMonitorApp/DeXMonitorApp.swift": {
+    "object": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/DeXMonitorApp.build/DeXMonitorApp.swift.o",
+    "swiftmodule": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/DeXMonitorApp.build/DeXMonitorApp~partial.swiftmodule",
+    "swift-dependencies": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/DeXMonitorApp.build/DeXMonitorApp.swiftdeps",
+    "diagnostics": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/DeXMonitorApp.build/DeXMonitorApp.dia"
+  },
+  "/Users/david/Desktop/sansung dex /macOS/Sources/DeXMonitorApp/SessionController.swift": {
+    "object": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/DeXMonitorApp.build/SessionController.swift.o",
+    "swiftmodule": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/DeXMonitorApp.build/SessionController~partial.swiftmodule",
+    "swift-dependencies": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/DeXMonitorApp.build/SessionController.swiftdeps",
+    "diagnostics": "/Users/david/Desktop/sansung dex /macOS/.build/arm64-apple-macosx/release/DeXMonitorApp.build/SessionController.dia"
+  }
+}
