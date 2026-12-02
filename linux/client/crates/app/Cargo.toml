@@ -10,7 +10,7 @@ name = "dexmonitor"
 path = "src/main.rs"
 
 [dependencies]
-gtk4 = { version = "0.9", features = ["v4_10"] }
+gtk4 = { version = "0.9", features = ["v4_6"] }
 core-protocol = { path = "../core-protocol" }
 core-adb = { path = "../core-adb" }
 core-discovery = { path = "../core-discovery" }

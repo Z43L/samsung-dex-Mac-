@@ -15,15 +15,31 @@ PROJECT="$(cd "$(dirname "$0")/.." && pwd)"
 CLIENT="$PROJECT/linux/client"
 APPDIR="$PROJECT/linux/dist/DeXMonitor.AppDir"
 OUT="$PROJECT/linux/dist/DeXMonitor-x86_64.AppImage"
-DEVROOT="${DEX_DEVROOT:-$HOME/workspace/.local/devroot}"
+# Objetivo campus 42: Ubuntu 22.04 (jammy), glibc 2.35, GTK 4.6,
+# FFmpeg 4.4. El devroot jammy trae esas versiones exactas y el
+# binario se compila con cargo-zigbuild contra glibc 2.35.
+DEVROOT="${DEX_DEVROOT:-$HOME/workspace/.local/devroot-jammy}"
+GLIBC_MAX="2.35"
 
 export RUSTUP_HOME="${RUSTUP_HOME:-$HOME/workspace/.local/rustup}"
 export CARGO_HOME="${CARGO_HOME:-$HOME/workspace/.local/cargo}"
-export PATH="$CARGO_HOME/bin:$PATH"
-export PKG_CONFIG_PATH="$DEVROOT/usr/lib/x86_64-linux-gnu/pkgconfig"
+export PATH="$CARGO_HOME/bin:$HOME/.local/bin:$HOME/workspace/.local/zig:$PATH"
+export PKG_CONFIG_PATH="$DEVROOT/usr/lib/x86_64-linux-gnu/pkgconfig:$DEVROOT/usr/share/pkgconfig"
+export PKG_CONFIG_ALLOW_CROSS=1
 
-echo "== build release =="
-(cd "$CLIENT" && DEX_DEVROOT="$DEVROOT" cargo build --offline --release -p app)
+# Guarda dura: ningún fichero del paquete puede pedir GLIBC > 2.35.
+check_glibc() {
+  local f="$1" max
+  max="$(objdump -T "$f" 2>/dev/null | grep -oE 'GLIBC_[0-9]+\.[0-9]+' | sed 's/GLIBC_//' | sort -V | tail -1 || true)"
+  [ -z "$max" ] && return 0
+  if [ "$(printf '%s\n%s\n' "$GLIBC_MAX" "$max" | sort -V | tail -1)" != "$GLIBC_MAX" ]; then
+    echo "ERROR: $f requiere GLIBC_$max (> $GLIBC_MAX, campus 42)" >&2
+    exit 1
+  fi
+}
+
+echo "== build release (zigbuild, glibc $GLIBC_MAX) =="
+(cd "$CLIENT" && DEX_DEVROOT="$DEVROOT" cargo zigbuild --offline --release --target x86_64-unknown-linux-gnu.2.35 -p app)
 
 echo "== AppDir =="
 rm -rf "$APPDIR"
@@ -33,17 +49,23 @@ mkdir -p "$APPDIR/usr/bin" "$APPDIR/usr/lib" \
          "$APPDIR/usr/share/icons/hicolor/scalable/apps" \
          "$APPDIR/usr/share/glvnd/egl_vendor.d"
 
-BIN="$CLIENT/target/release/dexmonitor"
+BIN="$CLIENT/target/x86_64-unknown-linux-gnu/release/dexmonitor"
+check_glibc "$BIN"
 cp "$BIN" "$APPDIR/usr/bin/dexmonitor"
 
-# Librerías: todo lo que ldd resuelve (con el devroot delante para
-# GTK/FFmpeg) excepto el núcleo que siempre aporta el host.
+# Librerías: el cierre que resuelve el ld.so de jammy (2.35) con la
+# ruta del devroot jammy delante — así las transitivas (libvpx,
+# libx264… de libavcodec58) salen de jammy, no del host — excepto el
+# núcleo que siempre aporta el host.
 EXCLUDE='^(libc\.so\.6|libm\.so\.6|libdl\.so\.2|libpthread\.so\.0|librt\.so\.1|libgcc_s\.so\.1|ld-linux.*)$'
-LD_LIBRARY_PATH="$DEVROOT/usr/lib/x86_64-linux-gnu" ldd "$BIN" \
+JAMMY_LD="$DEVROOT/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2"
+JAMMY_LP="$DEVROOT/usr/lib/x86_64-linux-gnu:$DEVROOT/lib/x86_64-linux-gnu"
+"$JAMMY_LD" --library-path "$JAMMY_LP" --list "$BIN" \
   | awk '/=> \//{print $3} /^\//{print $1}' | sort -u | while read -r lib; do
     base="$(basename "$lib")"
     [[ "$base" =~ $EXCLUDE ]] && continue
     cp -L "$lib" "$APPDIR/usr/lib/$base"
+    check_glibc "$APPDIR/usr/lib/$base"
   done
 # Mesa EGL se carga por dlopen (no sale en ldd): se incluye a mano.
 cp -L "$DEVROOT/usr/lib/x86_64-linux-gnu/libEGL_mesa.so.0" "$APPDIR/usr/lib/" 2>/dev/null || true

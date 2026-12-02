@@ -86,3 +86,58 @@ fn same_role_second_registration_rejected() {
     let text = String::from_utf8_lossy(&buf[..n]).to_string();
     assert!(text.contains("ERR"), "second same-role must be rejected, got: {text}");
 }
+
+// ---------- WebSocket transport (Fase 5b) ----------
+
+fn start_relay_ws() -> String {
+    let listener = TcpListener::bind("127.0.0.1:0").unwrap();
+    let addr = listener.local_addr().unwrap().to_string();
+    std::thread::spawn(move || relay::ws::serve_ws(listener));
+    addr
+}
+
+fn ws_client(addr: &str, code: &str, role: &str) -> tungstenite::WebSocket<std::net::TcpStream> {
+    let stream = std::net::TcpStream::connect(addr).unwrap();
+    let (mut ws, _resp) = tungstenite::client(format!("ws://{addr}/"), stream).unwrap();
+    ws.send(tungstenite::Message::Text(format!("HELLO {code} {role}").into())).unwrap();
+    ws
+}
+
+#[test]
+fn ws_pairing_and_binary_pipe() {
+    let addr = start_relay_ws();
+    let code = channel_code("902104", 'c');
+    let addr2 = addr.clone();
+    let code2 = code.clone();
+    let phone = std::thread::spawn(move || {
+        let mut ws = ws_client(&addr2, &code2, "phone");
+        // Espera el PAIRED
+        loop {
+            if let Ok(tungstenite::Message::Text(t)) = ws.read() {
+                if t == "PAIRED" { break; }
+            }
+        }
+        ws
+    });
+    let mut pc = ws_client(&addr, &code, "pc");
+    loop {
+        if let Ok(tungstenite::Message::Text(t)) = pc.read() {
+            if t == "PAIRED" { break; }
+        }
+    }
+    let mut phone = phone.join().unwrap();
+
+    // Frame v1 como mensaje binario, ida y vuelta.
+    let frame = Frame::new(CH_VIDEO, FLAG_HEVC | FLAG_KEYFRAME, 777, vec![7u8; 500]);
+    let encoded = frame.encode();
+    pc.send(tungstenite::Message::Binary(encoded.clone().into())).unwrap();
+    match phone.read().unwrap() {
+        tungstenite::Message::Binary(data) => assert_eq!(data, encoded),
+        other => panic!("esperado binario, llegó {other:?}"),
+    }
+    phone.send(tungstenite::Message::Binary(vec![1, 2, 3].into())).unwrap();
+    match pc.read().unwrap() {
+        tungstenite::Message::Binary(data) => assert_eq!(data, vec![1, 2, 3]),
+        other => panic!("esperado binario, llegó {other:?}"),
+    }
+}

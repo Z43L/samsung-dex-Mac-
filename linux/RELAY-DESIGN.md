@@ -27,7 +27,7 @@ cualquier cosa que exija puertos entrantes en el campus.
 ## Arquitectura elegida
 
 ```
- Galaxy (dex-server) ──WSS saliente──▶  RELAY (VPS)  ◀──WSS saliente── PC campus (dexmonitor)
+ Galaxy (dex-server) ──WSS saliente──▶  RELAY (Mac de casa + túnel gratis)  ◀──WSS saliente── PC campus (dexmonitor)
         pairing por código de 6 dígitos · el relay es un tubo tonto: empareja y copia bytes
 ```
 
@@ -63,6 +63,15 @@ cualquier cosa que exija puertos entrantes en el campus.
 - El código de emparejamiento caduca a los 10 min y es de un solo uso.
 
 ## Latencia esperada (honesta)
+
+**Sin VPS (decisión 2026-12-02)**: el relay se ejecuta en el Mac de
+casa y se expone con un túnel gratuito de Cloudflare
+(`cloudflared tunnel --url`, URL `https://*.trycloudflare.com`) o
+Tailscale Funnel (URL `*.ts.net` estable). El relay escucha solo en
+localhost en modo WebSocket (`--ws`); el túnel termina el TLS, así
+que el relay no gestiona certificados. Arranque en un comando:
+`linux/relay-hosting/start-relay-mac.sh`. Detalle en
+`linux/relay-hosting/README.md`.
 
 Relay en un VPS en España/UE cercano: PC→relay→móvil añade
 ~20–50 ms sobre el RTT base. DeX de escritorio sigue siendo usable

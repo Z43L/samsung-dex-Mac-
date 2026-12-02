@@ -10,6 +10,8 @@
 //! no buffered reader can swallow payload bytes that a client
 //! pipelines right after its HELLO.
 
+pub mod ws;
+
 use std::collections::HashMap;
 use std::io::{Read, Write};
 use std::net::{TcpListener, TcpStream};

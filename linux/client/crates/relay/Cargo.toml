@@ -7,7 +7,10 @@ description = "DeXMonitor relay: pairing-by-code byte pipe for restricted networ
 
 [dependencies]
 core-protocol = { path = "../core-protocol" }
+tungstenite = "0.24"
 
 [[bin]]
 name = "dexmonitor-relay"
 path = "src/main.rs"
+
+[dev-dependencies]

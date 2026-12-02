@@ -9,3 +9,9 @@ description = "Wi-Fi-first session state machine: reconnect + adaptive bitrate"
 core-protocol = { path = "../core-protocol" }
 core-adb = { path = "../core-adb" }
 core-discovery = { path = "../core-discovery" }
+tungstenite = { version = "0.24", features = ["rustls-tls-webpki-roots"] }
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
+webpki-roots = "0.26"
+
+[dev-dependencies]
+relay = { path = "../relay" }

@@ -14,6 +14,8 @@
 //! Everything is driven by `tick(now)` with an injected clock and a
 //! `Connector` trait, so the whole machine is testable headless.
 
+pub mod relay;
+
 use core_protocol::*;
 use std::collections::VecDeque;
 use std::fmt;
@@ -181,7 +183,7 @@ impl Link for TcpLink {
     }
 }
 
-fn now_us() -> i64 {
+pub(crate) fn now_us() -> i64 {
     std::time::SystemTime::now()
         .duration_since(std::time::UNIX_EPOCH)
         .map(|d| d.as_micros() as i64)

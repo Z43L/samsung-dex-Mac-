@@ -140,8 +140,30 @@ Lo que se añade respecto a la versión Mac:
   del túnel y la crate `session` lo reutiliza vía un `RelayConnector`.
   **5a ✅ HECHA (2026-12-02)**: crate `relay` — núcleo de emparejamiento por
   código + tubo de bytes, 3 tests de integración (un frame v1 real cruza el
-  relay byte a byte). Siguen: 5b WSS+proxy y despliegue en VPS, 5c modo
-  saliente en el servidor Android + cifrado E2E.
+  relay byte a byte).
+  **5b ✅ HECHA (2026-12-02)**: transporte WebSocket en el relay
+  (`dexmonitor-relay --ws`, pensado para vivir tras un túnel que termina
+  el TLS), `RelayConnector` + `WsLink` en la crate `session` (wss con
+  rustls + raíces webpki, proxy HTTPS vía CONNECT respetando NO_PROXY,
+  mismo handshake/keyframe/reconexión que el camino Wi-Fi) y sección
+  Relay en la app (URL + código de 6 dígitos, variable
+  `DEXMONITOR_RELAY_URL`). Test de sesión completa a través de un relay
+  WS real con teléfono simulado: handshake, vídeo y ping/pong cruzan.
+  **Sin VPS (decisión suya)**: el relay corre en el Mac de casa tras un
+  túnel gratuito de Cloudflare (o Tailscale Funnel) —
+  `linux/relay-hosting/`. Sigue: 5c modo saliente en el servidor
+  Android + cifrado E2E.
+
+- **Objetivo campus 42 — glibc 2.35 ✅ (2026-12-02)**: la máquina del
+  campus es Ubuntu 22.04 (glibc 2.35 — no existe glibc 3.5 —, GTK 4.6,
+  FFmpeg 4.4). La app se compila con `cargo-zigbuild` contra glibc
+  2.35 usando un devroot jammy (`~/.local/devroot-jammy`: GTK 4.6.9,
+  libavcodec 58) y la feature del crate gtk4 baja a `v4_6` (sin
+  `set_content_fit`, 4.8+). Verificado: el binario pide como máximo
+  GLIBC_2.34; self-check y UI (Xvfb) corren en un entorno jammy puro
+  (su propio ld.so 2.35); `build-appimage.sh` empaqueta las librerías
+  jammy y FALLA si algo del paquete requiere GLIBC > 2.35. AppImage
+  resultante: 54 MB.
 
 Dispositivos de prueba: Galaxy S23 Ultra de David (el suyo real) y el S24 Ultra
 para el que se diseñó la app Mac.

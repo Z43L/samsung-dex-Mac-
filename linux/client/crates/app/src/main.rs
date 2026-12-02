@@ -36,6 +36,7 @@ enum UiUpdate {
 
 enum Cmd {
     Connect(usize), // profile index
+    ConnectRelay { url: String, code: String, profile_idx: usize },
     Disconnect,
     Discover,
     Input(Vec<u8>),
@@ -115,11 +116,50 @@ fn spawn_worker(queues: Arc<Queues>) {
 
 fn worker_loop(queues: Arc<Queues>) {
     use dex_media::{AudioSink, MemorySink, Renderer, VideoDecoder};
-    use session::{Connector, Session, WifiConnector};
+    use session::relay::RelayConnector;
+    use session::{Event, Session, WifiConnector};
 
     let push = |u: UiUpdate| queues.ui.lock().unwrap().push_back(u);
 
-    let mut sess: Option<Session<WifiConnector>> = None;
+    /// La sesión activa, sea por Wi-Fi (ADB) o por relay (campus).
+    enum AnySession {
+        Wifi(Session<WifiConnector>),
+        Relay(Session<RelayConnector>),
+    }
+    impl AnySession {
+        fn tick(&mut self, now: Instant) {
+            match self {
+                AnySession::Wifi(s) => s.tick(now),
+                AnySession::Relay(s) => s.tick(now),
+            }
+        }
+        fn drain_events(&mut self) -> Vec<Event> {
+            match self {
+                AnySession::Wifi(s) => s.drain_events(),
+                AnySession::Relay(s) => s.drain_events(),
+            }
+        }
+        fn send_input(&mut self, payload: &[u8]) -> session::Result<()> {
+            match self {
+                AnySession::Wifi(s) => s.send_input(payload),
+                AnySession::Relay(s) => s.send_input(payload),
+            }
+        }
+        fn send_control(&mut self, payload: &[u8]) -> session::Result<()> {
+            match self {
+                AnySession::Wifi(s) => s.send_control(payload),
+                AnySession::Relay(s) => s.send_control(payload),
+            }
+        }
+        fn last_rtt_ms(&self) -> Option<f64> {
+            match self {
+                AnySession::Wifi(s) => s.last_rtt_ms,
+                AnySession::Relay(s) => s.last_rtt_ms,
+            }
+        }
+    }
+
+    let mut sess: Option<AnySession> = None;
     let mut decoder: Option<VideoDecoder> = None;
     let mut renderer: Option<Renderer> = None;
     let mut audio = MemorySink::default(); // replaced by ALSA when available
@@ -165,12 +205,21 @@ fn worker_loop(queues: Arc<Queues>) {
                             };
                             let mut s = Session::new(connector, profile_idx);
                             s.start(Instant::now());
-                            sess = Some(s);
+                            sess = Some(AnySession::Wifi(s));
                             decoder = VideoDecoder::new(true).ok();
                             renderer = Renderer::new_headless().ok();
                         }
                         Err(e) => push(UiUpdate::Log(format!("adb: {e}"))),
                     }
+                }
+                Cmd::ConnectRelay { url, code, profile_idx } => {
+                    push(UiUpdate::Log(format!("Conectando por relay {url}…")));
+                    let connector = RelayConnector { base_url: url, code };
+                    let mut s = Session::new(connector, profile_idx);
+                    s.start(Instant::now());
+                    sess = Some(AnySession::Relay(s));
+                    decoder = VideoDecoder::new(true).ok();
+                    renderer = Renderer::new_headless().ok();
                 }
                 Cmd::Disconnect => {
                     sess = None;
@@ -193,7 +242,6 @@ fn worker_loop(queues: Arc<Queues>) {
         if let Some(s) = &mut sess {
             s.tick(Instant::now());
             for ev in s.drain_events() {
-                use session::Event;
                 match ev {
                     Event::StateChanged(st) => {
                         push(UiUpdate::State(format!("{st:?}")));
@@ -209,7 +257,7 @@ fn worker_loop(queues: Arc<Queues>) {
                     }
                     Event::Telemetry(t) => {
                         push(UiUpdate::Hud {
-                            rtt: s.last_rtt_ms,
+                            rtt: s.last_rtt_ms(),
                             battery: Some(t.battery),
                             fps: Some(t.fps),
                             bitrate: Some(t.bitrate_kbps),
@@ -303,6 +351,29 @@ fn build_ui(app: &gtk4::Application, queues: Arc<Queues>) {
     connect_btn.add_css_class("suggested-action");
     let disconnect_btn = gtk4::Button::with_label("Desconectar");
 
+    let relay_url = gtk4::Entry::new();
+    relay_url.set_placeholder_text(Some("wss://tu-relay… (o ws://127.0.0.1:4430)"));
+    if let Ok(u) = std::env::var("DEXMONITOR_RELAY_URL") {
+        relay_url.set_text(&u);
+    }
+    let relay_code = gtk4::Entry::new();
+    relay_code.set_placeholder_text(Some("Código de 6 dígitos del móvil"));
+    relay_code.set_max_length(6);
+    let relay_btn = gtk4::Button::with_label("Conectar por relay (campus)");
+    {
+        let q = queues.clone();
+        let url_w = relay_url.clone();
+        let code_w = relay_code.clone();
+        let drop_w = profile_drop.clone();
+        relay_btn.connect_clicked(move |_| {
+            q.cmd.lock().unwrap().push_back(Cmd::ConnectRelay {
+                url: url_w.text().to_string(),
+                code: code_w.text().to_string(),
+                profile_idx: drop_w.selected() as usize,
+            });
+        });
+    }
+
     let hud = gtk4::Label::new(Some("RTT — · Batería — · FPS — · Bitrate —"));
     hud.set_wrap(true);
     hud.set_xalign(0.0);
@@ -327,6 +398,11 @@ fn build_ui(app: &gtk4::Application, queues: Arc<Queues>) {
     side.append(&connect_btn);
     side.append(&disconnect_btn);
     side.append(&gtk4::Separator::new(gtk4::Orientation::Horizontal));
+    side.append(&gtk4::Label::new(Some("Relay (red capada / campus)")));
+    side.append(&relay_url);
+    side.append(&relay_code);
+    side.append(&relay_btn);
+    side.append(&gtk4::Separator::new(gtk4::Orientation::Horizontal));
     side.append(&hud);
     side.append(&nav_row);
     side.append(&gtk4::Separator::new(gtk4::Orientation::Horizontal));
@@ -336,7 +412,6 @@ fn build_ui(app: &gtk4::Application, queues: Arc<Queues>) {
     let picture = gtk4::Picture::new();
     picture.set_hexpand(true);
     picture.set_vexpand(true);
-    picture.set_content_fit(gtk4::ContentFit::Contain);
     picture.set_can_shrink(true);
     picture.set_focusable(true);
 

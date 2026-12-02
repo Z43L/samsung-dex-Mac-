@@ -5,9 +5,17 @@
 use std::net::TcpListener;
 
 fn main() -> std::io::Result<()> {
-    let addr = std::env::args().nth(1).unwrap_or_else(|| "0.0.0.0:4430".to_string());
+    let args: Vec<String> = std::env::args().collect();
+    let ws_mode = args.iter().any(|a| a == "--ws");
+    let addr = args.iter().find(|a| a.contains(':') && !a.starts_with('-'))
+        .cloned().unwrap_or_else(|| "0.0.0.0:4430".to_string());
     let listener = TcpListener::bind(&addr)?;
-    eprintln!("dexmonitor-relay escuchando en {addr}");
-    relay::serve(listener);
+    if ws_mode {
+        eprintln!("dexmonitor-relay (WebSocket) escuchando en {addr}");
+        relay::ws::serve_ws(listener);
+    } else {
+        eprintln!("dexmonitor-relay (TCP) escuchando en {addr}");
+        relay::serve(listener);
+    }
     Ok(())
 }
