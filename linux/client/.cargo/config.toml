@@ -1,0 +1,7 @@
+# Build 100% offline con las crates vendorizadas del proyecto
+# (regla de David: si está en el proyecto, se usa el del proyecto).
+[source.crates-io]
+replace-with = "vendored-sources"
+
+[source.vendored-sources]
+directory = "../vendor/crates"

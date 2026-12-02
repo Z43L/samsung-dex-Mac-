@@ -124,12 +124,18 @@ public final class Main {
 
             // Telemetry + Android->Mac clipboard watcher loop
             final HardwareVideoEncoder encRef = encoder;
+            final VirtualDisplayController dispRef = displayController;
             Thread telemetryThread = new Thread(() -> {
                 int tick = 0;
                 while (active.get()) {
                     try {
                         Thread.sleep(500);
                         tick++;
+                        // Watchdog: if the virtual display fell out of ON
+                        // (device dozed mid-session), power it back ON.
+                        if (tick % 4 == 0) {
+                            try { dispRef.ensureDisplayOn(); } catch (Throwable ignored) {}
+                        }
                         // Sync Android -> Mac clipboard whenever it changes
                         String currentClip = clipboardController.getText();
                         if (currentClip != null && !currentClip.isEmpty() && !currentClip.equals(lastClipboardText[0])) {

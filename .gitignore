@@ -1,0 +1,13 @@
+.build/
+macOS/.build/
+*.DS_Store
+._*
+
+# Rust (linux/client)
+linux/client/target/
+
+# Fase 4 (distribuibles: van a GitHub Releases, no al repo)
+linux/dist/
+
+# Crates vendorizadas: regenerables con `cargo vendor` (110 MB)
+linux/vendor/crates/

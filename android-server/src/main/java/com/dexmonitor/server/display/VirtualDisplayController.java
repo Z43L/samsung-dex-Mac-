@@ -63,6 +63,9 @@ public final class VirtualDisplayController {
             throw new IllegalStateException("VirtualDisplay returned null Display");
         }
         this.displayId = display.getDisplayId();
+        // The display can be born OFF when the device is dozing/locked:
+        // power it ON explicitly or the encoder will never see a frame.
+        ensureDisplayOn();
         configureDesktopFreeformMode(this.displayId);
         System.out.println("[DeXMonitor] Created VirtualDisplay id=" + displayId + " (" + width + "x" + height + " @" + dpi + "dpi)");
         return this.displayId;
@@ -164,6 +167,22 @@ public final class VirtualDisplayController {
 
     public int getDisplayId() {
         return displayId;
+    }
+
+    /**
+     * If our VirtualDisplay is not ON (device dozed, display group powered
+     * down, ...), ask DisplayManager to power it ON again. Cheap and
+     * idempotent: intended to be called periodically by a watchdog.
+     * Returns true if the display is ON (or was successfully requested ON).
+     */
+    public boolean ensureDisplayOn() {
+        if (virtualDisplay == null) return false;
+        Display display = virtualDisplay.getDisplay();
+        if (display == null) return false;
+        int state = display.getState();
+        if (state == Display.STATE_ON) return true;
+        System.out.println("[DeXMonitor] VirtualDisplay state=" + state + " (not ON), requesting power ON");
+        return DisplayPower.requestOn(displayId);
     }
 
     public void setSurface(Surface surface) {
