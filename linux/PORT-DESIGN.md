@@ -132,6 +132,17 @@ Lo que se añade respecto a la versión Mac:
   del AppImage resuelve el adb DENTRO del paquete y lo ejecuta (1.0.41);
   la UI arranca desde el AppImage por Broadway headless.
 
+- **Fase 5 — Modo Relay** (en curso, diseño en `linux/RELAY-DESIGN.md`): la
+  máquina objetivo pasa a ser un Linux del campus de 42 con la red capada
+  (sin LAN compartida con el móvil, sin mDNS, sin puertos entrantes) → ADB
+  por red imposible. Solución: relay saliente WSS/443 con emparejamiento por
+  código (patrón TeamViewer/AnyDesk); el protocolo v1 viaja intacto dentro
+  del túnel y la crate `session` lo reutiliza vía un `RelayConnector`.
+  **5a ✅ HECHA (2026-12-02)**: crate `relay` — núcleo de emparejamiento por
+  código + tubo de bytes, 3 tests de integración (un frame v1 real cruza el
+  relay byte a byte). Siguen: 5b WSS+proxy y despliegue en VPS, 5c modo
+  saliente en el servidor Android + cifrado E2E.
+
 Dispositivos de prueba: Galaxy S23 Ultra de David (el suyo real) y el S24 Ultra
 para el que se diseñó la app Mac.
 

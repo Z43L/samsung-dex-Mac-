@@ -11,6 +11,7 @@ members = [
     "crates/core-input",
     "crates/session",
     "crates/app",
+    "crates/relay",
 ]
 
 [workspace.package]
